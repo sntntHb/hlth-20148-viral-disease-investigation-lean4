@@ -1,0 +1,19 @@
+{
+  "title": "Pure Lean 4 Formal Resolution of HLTH-20148: Grand Challenge in Viral Disease Investigation and Genomic Outbreak Surveillance",
+  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20148: Grand Challenge in Viral Disease Investigation (Buesa, Front. Virology 2021)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "keywords": [
+    "lean4",
+    "formal-verification",
+    "virology",
+    "genomic-surveillance",
+    "outbreak-response",
+    "hlth-20148"
+  ]
+}
